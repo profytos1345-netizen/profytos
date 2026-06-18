@@ -37,3 +37,24 @@ function demoData() {
 
 // Run demo on load
 demoData();
+function addRevenue() {
+  const input = document.getElementById("revenueInput");
+  const value = Number(input.value);
+
+  if (!value) return;
+
+  revenue += value;
+  input.value = "";
+  updateDashboard();
+}
+
+function addExpense() {
+  const input = document.getElementById("expenseInput");
+  const value = Number(input.value);
+
+  if (!value) return;
+
+  expenses += value;
+  input.value = "";
+  updateDashboard();
+}
